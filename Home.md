@@ -6,6 +6,8 @@
 * D. Richard Smith
 * Yiguo Sun
 
+[[Glossary|glossary]]
+
 [[Interests and Skills for Task Allocation|task-allocation-matrix]]
 
 [[Weekly Minutes|weekly-minutes]]
