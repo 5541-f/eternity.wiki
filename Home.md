@@ -12,4 +12,4 @@
 
 [[Interests and Skills for Task Allocation|task-allocation-matrix]]
 
-[[Weekly Minutes|minutes]]
+[[Weekly Minutes|weekly-minutes]]
