@@ -2,7 +2,7 @@
 Discussed and selected:
 * Slack for team communication
 * GitHub for code and wiki hosting
-* Java for implementation
+* Java as implementation language
 
 #### Week 2 (2016/01/26 - 2016/02/01)
 
