@@ -10,6 +10,6 @@
 * D. Richard Smith
 * Yiguo Sun
 
-[[Interests and Skills for Task Allocation|task-matrix]]
+[[Interests and Skills for Task Allocation|task-allocation-matrix]]
 
 [[Weekly Minutes|minutes]]
