@@ -1,4 +1,4 @@
-#### COMP 5541 - Tools and Techniques for Software Engineering - Winter 2016
+#### COMP 5541 - Winter 2016
 ##### Team F:
 * Karl Samaha
 * Yi Shen
