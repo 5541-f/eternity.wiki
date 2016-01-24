@@ -1,7 +1,7 @@
-## COMP 5541
-## Tools and Techniques for Software Engineering
-## Winter 2016
-## Team F
+### COMP 5541
+### Tools and Techniques for Software Engineering
+### Winter 2016
+### Team F
 
 ### Instructor:
 * Pankaj Kamthan
