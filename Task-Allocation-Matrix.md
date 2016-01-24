@@ -3,5 +3,10 @@
 ### Course: COMP 5541
 ### Team: F
 
-|Member Name|Interests|Skills|
-|-----------|---------|------|
+|Member Name     |Interests|Skills|
+|----------------|---------|------|
+|Karl Samaha     |         |      |
+|Yi Shen         |         |      |
+|Dana Short      |         |      |
+|D. Richard Smith|         |      |
+|Yiguo Sun       |         |      |
