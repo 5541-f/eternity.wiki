@@ -15,18 +15,18 @@ Questions:
 * Gender (choice)
 * Educational Attainment
 * Occupation
-* Frequency of use (choice)
-* What do you use it for the most?
-* What do you look for in a calculator when choosing one to purchase?
+* How often do you use a calculator?
+* What do you use your calculator for the most?
+* What specific feature do you look for in a calculator when purchasing one?
 * Would you prefer a touch, mouse or keyboard interface? Give order
 * What do you use the most on your calculator?
-* What bothers you the most about your calculator?
+* Are there certain features (or lack thereof) that bother you about your current calculator? If so, what are they?
 * What type of features would you like your calculator to have?
 * Are there any features you consider useless?
 * What type of UI would you prefer? (give a choice of different layouts)
 * Ask to clarify certain answers
 * How many different colors are on your calculator?
-* Do color coded buttons help or distract you?
+* Do color coded buttons help or distract you while using your calculator?
 * Do you prefer a 2-line or 1-line interface?
 * How often do you use the memory feature on your calculator?
 * 
