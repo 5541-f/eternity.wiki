@@ -5,7 +5,7 @@
 
 |Member Name     |Interests        |Skills           |
 |----------------|-----------------|-----------------|
-|Karl Samaha     |                 |                 |
+|Karl Samaha     |       everything          |       Java, ~Android Studio          |
 |Yi Shen         |                 |                 |
 |Dana Short      |                 |                 |
 |D. Richard Smith|                 |                 |
@@ -13,7 +13,7 @@
 
 |Member Name     |Iteration 1 Tasks|Iteration 2 Tasks|
 |----------------|-----------------|-----------------|
-|Karl Samaha     |                 |                 |
+|Karl Samaha     |     interview(s)            |                 |
 |Yi Shen         |                 |                 |
 |Dana Short      |                 |                 |
 |D. Richard Smith|                 |                 |
