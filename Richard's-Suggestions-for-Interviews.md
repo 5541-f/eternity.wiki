@@ -1,12 +1,13 @@
 ### Written Format
+##### Demographics
 Age:
 
 Sex:
 
 Educational Attainment:
 
-Field of Study and/or Profession:
-
+Field(s) of Study and/or Profession:
+##### Questionaire
 Do/Have you used a calculator for your job/studies? If so, at what frequency and complexity?
 
 Do/Have you used a calculator other than for your job/studies? If so, at what frequency and complexity?
@@ -20,3 +21,5 @@ What is your preferred format/interaction for a calculator? Why?
 How would you arrange/rearrange this calculator?
 
 _some sort of a diagram_
+
+### 
