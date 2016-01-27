@@ -6,8 +6,9 @@ Types of Interviewees:
 * Frequent User/Non-frequent user
 
 Interviewees: 
-* CEGEP student in sciences program
+* CEGEP student in sciences program (pilot)
 * PhD student (chemistry)
+* 
 
 Questions:
 * Age (choice)
