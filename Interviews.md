@@ -24,7 +24,7 @@
 * What type of features would you like your calculator to have?
 * Are there any features you consider useless?
 * What type of UI would you prefer? (give a choice of different layouts)
-* Ask to clarify certain answers
+* __Ask to clarify certain answers
 * How many different colors are on your calculator?
 * Do color coded buttons help or distract you while using your calculator?
 * Do you prefer a 2-line or 1-line interface?
