@@ -9,3 +9,22 @@ Interviewees:
 * CEGEP student in sciences program
 * PhD student (chemistry)
 
+Questions:
+* Age (choice)
+* Gender (choice)
+* Educational Attainment
+* Occupation
+* Frequency of use (choice)
+* What do you use it for the most?
+* What do you look for in a calculator when choosing one to purchase?
+* Would you prefer a touch, mouse or keyboard interface? Give order
+* What do you use the most on your calculator?
+* What bothers you the most about your calculator?
+* What type of features would you like your calculator to have?
+* Are there any features you consider useless?
+* What type of UI would you prefer? (give a choice of different layouts)
+* Ask to clarify certain answers
+* 
+
+
+
