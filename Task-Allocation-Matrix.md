@@ -16,5 +16,5 @@
 |Karl Samaha     |     interview(s)            |                 |
 |Yi Shen         |                 |                 |
 |Dana Short      |                 |                 |
-|D. Richard Smith|                 |                 |
+|D. Richard Smith|    glossary             |                 |
 |Yiguo Sun       |                 |                 |
