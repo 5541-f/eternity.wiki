@@ -1,16 +1,16 @@
-## Types of Interviewees:
+### Types of Interviewees:
 
 * Student/Professional
 * Younger/Older
 * Technical/Non-Technical
 * Frequent User/Non-frequent user
 
-## Interviewees: 
+### Interviewees: 
 * CEGEP student in sciences program (pilot)
 * PhD student (chemistry)
 * 
 
-##Questions:
+### Questions:
 * Age (choice)
 * Gender (choice)
 * Educational Attainment
