@@ -1,4 +1,4 @@
-* ## Interests and Skills for Task Allocation
+## Interests and Skills for Task Allocation
 
 ### Course: COMP 5541
 ### Team: F
