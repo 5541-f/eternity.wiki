@@ -8,9 +8,9 @@ Educational Attainment:
 
 Field(s) of Study and/or Profession:
 ##### Questionnaire
-Do/Have you used a calculator for your job/studies? If so, at what frequency and complexity?
+Have you used a calculator for your job/studies? If so, at what frequency and complexity?
 
-Do/Have you used a calculator other than for your job/studies? If so, at what frequency and complexity?
+What have you used a calculator for other than for your job/studies? If so, at what frequency and complexity?
 
 What functions do you look for in a calculator? Why?
 
