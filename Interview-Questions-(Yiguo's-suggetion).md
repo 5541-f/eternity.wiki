@@ -14,7 +14,7 @@ d) it is ok to accept the recommend notification from webpage provider.
 
 ‘4  Do you always work or study during night?
 
-‘5 Do you prefer monitor lines to show in calculate? Two lines? Thress lines?  If more line will provide recall function and adjust function.
+‘5 Do you prefer more than one monitor lines to show in calculate? Two lines? Thress lines?  If more line will provide recall function and adjust function.
 
 ‘6 Do you like to have two modes (daytime or night) or automatic switch due to your timezone?
 Daytime mode is with decreased brightness which may protect your eyes or reduce your tired feeling.
