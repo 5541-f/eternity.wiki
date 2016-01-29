@@ -1,6 +1,7 @@
 Specific Questions:
 (1-6 focus on interface, and the functions may attract customers)
 (7- 12 focus on specific functions and specific design for calculator)
+
 ‘1 Do you prefer to use Calculate APP or Online Calculate software?
 
 ‘2 If you choose APP, which platform you use: OS, Windows, Android or other?
