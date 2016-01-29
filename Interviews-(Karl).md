@@ -26,10 +26,12 @@
 * What type of UI would you prefer? (give a choice of different layouts)
 * _Ask to clarify certain answers_ 
 * How many different colors are on your calculator?
-* Do color coded buttons help or distract you while using your calculator?
+* Would you prefer having color coded buttons on your calculator?
+* If yes, how many different colors would you like to see?
 * Do you prefer a 2-line or 1-line interface?
 * How often do you use the memory feature on your calculator?
-* 
+* Are there any features on your calculator that you never use?
+
 
 
 
