@@ -3,7 +3,6 @@
 * Age:
 * Gender: 
 * What is your highest level educational attainment:
-* What is your current profession?
 * What is your current occupation, or field of study?
 * How often do you use your calculator?
 * What type(s) of calculator do you use? (scientific, standard, programming, online, smartphone, etc.)
@@ -20,6 +19,11 @@
 * Other than the standard operators, what functions are essential to you on your calculator?
 * Would a day/night mode be something of interest to you?
 * Do you prefer having the "=" button bigger or equal to the rest of the operator buttons?
-* For each pair of functions below, select the one you use most:
+* For each group of functions below, select the function you use more frequently:
 a) sin(x) OR cos(x)
-b) 10^x
+b) 10^x OR pi^x
+c) ln(x) OR log(x)
+d) e^x OR sinh(x) OR cosh(x)  OR tanh(x)
+e) sqrt(x) OR Standard Deviation
+
+* 
