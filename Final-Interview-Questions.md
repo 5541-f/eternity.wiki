@@ -17,7 +17,7 @@
 * How often do you use the memory feature on your calculator?
 * Are there any features on your calculator that you never use?
 * Other than the standard operators (+-*/), what functions are essential to you on your calculator?
-* Would a day/night mode be something of interest to you?
+* Would a day/night mode (brightness and colors change dynamically) be something of interest to you?
 * Do you prefer having the "=" button bigger or equal to the rest of the operator buttons?
 * For each group of functions below, select the function you use more frequently:
 a) sin(x) OR cos(x)
