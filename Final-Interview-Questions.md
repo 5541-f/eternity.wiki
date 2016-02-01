@@ -10,7 +10,7 @@
 * Other than the purpose above, do you use your calculator for anything else?
 * On which platform do you use your calculator on? (web, desktop, mobile)
 * What kind of input-interface do you use the most? (touch, keyboard, mouse, voice) 
-* What kind of display interface do you like? (Note: suggest more than one line)
+* What kind of display interface do you like? (Note: suggest more than one line if interviewee is unsure)
 * Are the buttons on your calculator color-coded? If so, what do you like/dislike about that aspect?
 * Are there any features (or lack thereof) that bother you about your current calculator? If so, what are they?
 * What features do you look for when buying a calculator?
@@ -26,4 +26,3 @@ c) ln(x) OR log(x)
 d) e^x OR sinh(x) OR cosh(x)  OR tanh(x)
 e) sqrt(x) OR Standard Deviation
 
-* 
