@@ -16,7 +16,7 @@
 * Are there any features (or lack thereof) that bother you about your current calculator? If so, what are they?
 * How often do you use the memory feature on your calculator?
 * Are there any features on your calculator that you never use?
-* Other than the standard operators, what functions are essential to you on your calculator?
+* Other than the standard operators (+-*/), what functions are essential to you on your calculator?
 * Would a day/night mode be something of interest to you?
 * Do you prefer having the "=" button bigger or equal to the rest of the operator buttons?
 * For each group of functions below, select the function you use more frequently:
