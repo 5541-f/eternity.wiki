@@ -27,3 +27,17 @@ Specific Questions: (1-6 focus on interface, and the functions may attract custo
 ’13 As you provide five functions of question 12, which function do you use the mostly? Or you are not familiar with all functions in question 12?
 
 ’14 Do you think it is necessary or convenience to have two calculator modes, one is for standard (only provide normal calculation: addition, minus, multiply, divide.), and one is for scientific (have some scientific calculations like the functions in Question 12)
+
+
+
+* Do you use calculator frequently?
+* for what purpose? study? work? or else?
+* what is the frequency?
+* You are using a physical calculator or a native calculator in you laptop or others?
+* do you agree that it's still necessary to buy a physical calculator?
+* if you agree, what is your reason? as there is native calculator application in laptop and most mathematic functions can be done in excel(for accounting and statictics)
+* if you disagree, why you think so? do you prefer calculator on you phone or tablet or laptop.
+* do you satisfy with your calculator?
+* is there any feature should be improved? for example the shape? the button size? display format?
+* what functions do you most frequently use ?
+* for example the basic arithmetic+-*/=; inverse,square,cube,; trigonometric functions sin() cos() tan(); 10^x; logarithm or others?
