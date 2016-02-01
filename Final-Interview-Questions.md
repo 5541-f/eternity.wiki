@@ -11,9 +11,9 @@
 * On which platform do you use your calculator on? (web, desktop, mobile)
 * What kind of input-interface do you use the most? (touch, keyboard, mouse, voice) 
 * What kind of display interface do you like? (Note: suggest more than one line if interviewee is unsure)
+* What features do you look for when buying a calculator?
 * Are the buttons on your calculator color-coded? If so, what do you like/dislike about that aspect?
 * Are there any features (or lack thereof) that bother you about your current calculator? If so, what are they?
-* What features do you look for when buying a calculator?
 * How often do you use the memory feature on your calculator?
 * Are there any features on your calculator that you never use?
 * Other than the standard operators, what functions are essential to you on your calculator?
