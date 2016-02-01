@@ -1,1 +1,29 @@
-all together
+Specific Questions: (1-6 focus on interface, and the functions may attract customers) (7- 12 focus on specific functions and specific design for calculator)
+
+‘1 Do you prefer to use Calculate APP or Online Calculate software?
+
+‘2 If you choose APP, which platform you use: OS, Windows, Android or other?
+
+‘3 If you choose online calculate service, would you like a) there is only one calculate in the whole webpage, b) combined with some music broadcasting function, c) combined with some knowledge or hints that is related your work or study d) it is ok to accept the recommend notification from webpage provider.
+
+‘4 Do you always work or study during night?
+
+‘5 Do you prefer more than one monitor lines to show in calculate? Two lines? Thress lines? More lines will provide recall function and adjust function.
+
+‘6 Do you like to have two modes (daytime or night) or automatic switch due to your timezone? Daytime mode is with decreased brightness which may protect your eyes or reduce your tired feeling. Night mode is in increased brightness and break reminder function.
+
+‘7 which function (button) do you use mostly? “+” or “=”, or other?
+
+‘8 do you like to make your most using button the biggest one of all buttons?
+
+‘9 if you choose yes of question 8, do you like to make this biggest button on the right bottom of calculator? Or other position that you think is convenience.
+
+’10 which type of mathematic calculation you always to use? Just normally calculation, like addition, minus, multiply, divide. Or other scientific calculations?
+
+’11 If you always use other scientific calculation, would you mind list one or two of them?
+
+’12 If the following functions will be provided in calculator, please choose five functions that you used or may use in future, only can choose one from one group. ‘①sin(x), cos(x); ②10x, πx; ③ log e (x) = ln(x), log 10 (x); ④ex, sinh(x) XOR cosh(x), tanh(x); ⑤√x and σ (Standard Deviation) , ⑥ xy
+
+’13 As you provide five functions of question 12, which function do you use the mostly? Or you are not familiar with all functions in question 12?
+
+’14 Do you think it is necessary or convenience to have two calculator modes, one is for standard (only provide normal calculation: addition, minus, multiply, divide.), and one is for scientific (have some scientific calculations like the functions in Question 12)
