@@ -6,4 +6,20 @@
 * What is your current profession?
 * What is your current occupation, or field of study?
 * How often do you use your calculator?
-* For which purpose do you use your calculator for the most?
+* What type(s) of calculator do you use? (scientific, standard, programming, online, smartphone, etc.)
+* For which purpose do you use your calculator for the most? (school, work, etc.)
+* Other than the purpose above, do you use your calculator for anything else?
+* On which platform do you use your calculator on? (web, desktop, mobile)
+* What kind of input-interface do you use the most? (touch, keyboard, mouse, voice) 
+* What kind of display interface do you like? (Note: suggest more than one line)
+* Are the buttons on your calculator color-coded? If so, what do you like/dislike about that aspect?
+* Are there any features (or lack thereof) that bother you about your current calculator? If so, what are they?
+* What features do you look for when buying a calculator?
+* How often do you use the memory feature on your calculator?
+* Are there any features on your calculator that you never use?
+* Other than the standard operators, what functions are essential to you on your calculator?
+* Would a day/night mode be something of interest to you?
+* Do you prefer having the "=" button bigger or equal to the rest of the operator buttons?
+* For each pair of functions below, select the one you use most:
+a) sin(x) OR cos(x)
+b) 10^x
