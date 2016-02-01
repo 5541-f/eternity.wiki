@@ -67,3 +67,37 @@ Specific Questions: (1-6 focus on interface, and the functions may attract custo
 * Do you prefer a 2-line or 1-line interface?
 * How often do you use the memory feature on your calculator?
 * Are there any features on your calculator that you never use?
+
+
+
+
+
+Demographics
+
+Age:
+
+Sex:
+
+Educational Attainment:
+
+Field(s) of Study and/or Profession:
+
+Questionnaire
+
+* Have you used a calculator for your job/studies? If so, at what frequency and complexity?
+
+* Have you used a calculator for other than for your job/studies? If so, for what, at what frequency, and at what complexity?
+
+* What functions (mathematical) do you look for in a calculator? Why?
+
+* What features (non-mathematical) do you look for in a calculator? Why?
+
+* What is your preferred format/interaction (display/input) for a calculator? Why?
+
+* Which functions would you choose of the following?
+
+* list
+
+* How would you arrange/rearrange this calculator?
+
+* some sort of a diagram
