@@ -18,6 +18,10 @@ What features (non-mathematical) do you look for in a calculator? Why?
 
 What is your preferred format/interaction (display/input) for a calculator? Why?
 
+Which functions would you choose of the following?
+
+_list_
+
 How would you arrange/rearrange this calculator?
 
 _some sort of a diagram_
