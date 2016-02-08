@@ -2,7 +2,7 @@
 
 * Age:
 * Gender: 
-* What is your highest level educational attainment:
+* What is your highest level of educational attainment:
 * What is your current occupation, or field of study?
 * How often do you use your calculator?
 * What type(s) of calculator do you use? (scientific, standard, programming, online, smartphone, etc.)
