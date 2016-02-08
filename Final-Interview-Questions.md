@@ -7,7 +7,7 @@
 * How often do you use your calculator?
 * What type(s) of calculator do you use? (scientific, standard, programming, online, smartphone, etc.)
 * For which purpose do you use your calculator for the most? (school, work, etc.)
-* Other than the purpose above, do you use your calculator for anything else?
+* Other than the purpose above, do you use your calculator for anything else? If so, please specify.
 * On which platform do you use your calculator on? (web, desktop, mobile)
 * What kind of input-interface do you use the most? (touch, keyboard, mouse, voice) 
 * What kind of display interface do you like? (Note: suggest more than one line if interviewee is unsure)
