@@ -1,6 +1,6 @@
 Age: 50
 Gender: Female
-1.What is your highest level of educational attainment:
+1.What is your highest level of educational attainment:  
   Bachelor's of Engineering
 
 2.What is your current occupation, or field of study?
