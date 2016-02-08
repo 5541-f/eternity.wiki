@@ -1,19 +1,19 @@
-Age: 50
-Gender: Female
+Age: 50  
+Gender: Female  
 1.What is your highest level of educational attainment:  
-  Bachelor's of Engineering
+  Bachelor's of Engineering  
 
-2.What is your current occupation, or field of study?
- Real Estate Broker
+2.What is your current occupation, or field of study?  
+ Real Estate Broker  
 
-3.How often do you use your calculator? 
-  Everyday
+3.How often do you use your calculator?   
+  Everyday  
 
-4.What type(s) of calculator do you use? (scientific, standard, programming, online, smartphone, etc.)
-  Standard smartphone calculator. I also use a web calculator to calculate mortgage monthly payments and interest rates.
+4.What type(s) of calculator do you use? (scientific, standard, programming, online, smartphone, etc.)  
+  Standard smartphone calculator. I also use a web calculator to calculate mortgage monthly payments and interest rates.  
 
-5.For which purpose do you use your calculator for the most? (school, work, etc.)
-  Work, to evaluate housing costs and expenses.
+5.For which purpose do you use your calculator for the most? (school, work, etc.)  
+  Work, to evaluate housing costs and expenses.  
 
 6.Other than the purpose above, do you use your calculator for anything else? If so, please specify.
   No.
