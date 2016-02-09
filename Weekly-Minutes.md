@@ -31,9 +31,20 @@ Discussed interview strategies:
 
 #### Week 4 (2016/02/09 - 2016/01/15)
 
+###### Sprint Goals (Tentative)
+* Create Personas
+* Select Functions
+* Discuss Core/UI Implementation (Prototype)
 
 #### Week 5 (2016/02/16 - 2016/01/22)
 
+###### Sprint Goals (Tentative)
+* Implement Functions
+* Implement Core UI (Prototype)
+* Implement Tests (Functions)
 
 #### Week 6 (2016/02/23 - 2016/01/29)
 
+###### Sprint Goals (Tentative)
+* Polish Prototype?
+* Create Presentation
