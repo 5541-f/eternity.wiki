@@ -1,27 +1,25 @@
 #### Week 1 (2016/01/19 - 2016/01/25)
-##### Minutes
+###### Minutes
 Discussed and selected:
 * Slack for team communication
 * GitHub for code and wiki hosting
 * Java as implementation language
-
-#### Sprint Goals
+###### Sprint Goals
 Initial sync-up and discussion of preferences
 
 #### Week 2 (2016/01/26 - 2016/02/01)
-##### Minutes
+###### Minutes
 Discussed and selected interview questions
 
-##### Sprint Goals
+###### Sprint Goals
 * Make suggestions for interview questions
 * Compile suggestions into final questions
 
 #### Week 3 (2016/02/02 - 2016/02/08)
-##### Minutes
+###### Minutes
 Discussed interview strategies:
 * Decided to go with a questionnaire and follow up interview
-
-#### Sprint Goals
+###### Sprint Goals
 * Conduct pilot interview
 * Conduct interviews
 
