@@ -10,7 +10,6 @@ Initial sync-up and discussion of preferences
 #### Week 2 (2016/01/26 - 2016/02/01)
 ###### Minutes
 Discussed and selected interview questions
-
 ###### Sprint Goals
 * Make suggestions for interview questions
 * Compile suggestions into final questions
