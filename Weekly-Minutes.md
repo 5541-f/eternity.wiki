@@ -7,8 +7,7 @@ Discussed and selected:
 * Java as implementation language
 
 ###### Sprint Goals
-Initial sync-up and discussion of preferences
-
+* Initial sync-up and discussion of preferences for project
 
 #### Week 2 (2016/01/26 - 2016/02/01)
 ###### Minutes
