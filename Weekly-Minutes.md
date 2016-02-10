@@ -29,6 +29,14 @@ Discussed interview strategies:
 
 
 #### Week 4 (2016/02/09 - 2016/01/15)
+###### Minutes
+* Compiled interview results into single spreadsheet
+* Chose persona template
+* Assigned personas
+* Chose and assigned transcendental functions
+* Discussed use case templates/models
+* Discussed potential core implementation strategies
+** Follow up with professor
 
 ###### Sprint Goals (Tentative)
 * Create Personas
