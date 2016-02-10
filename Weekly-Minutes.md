@@ -21,7 +21,7 @@ Discussed and selected interview questions
 #### Week 3 (2016/02/02 - 2016/02/08)
 ###### Minutes
 Discussed interview strategies:
-* Decided to go with a questionnaire and follow up interview
+* Decided to go with a base questions and follow up questions
 
 ###### Sprint Goals
 * Conduct pilot interview
