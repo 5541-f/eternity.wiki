@@ -32,6 +32,7 @@ Discussed interview strategies:
 
 ###### Sprint Goals (Tentative)
 * Create Personas
+* Use cases
 * Select Functions
 * Discuss Core/UI Implementation (Prototype)
 
