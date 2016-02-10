@@ -13,8 +13,8 @@
 
 |Member Name     |Transcendental Function|Iteration 1 Tasks|Iteration 2 Tasks|
 |----------------|-----------------------|-----------------|-----------------|
-|Karl Samaha     |                       |     interview(s)|                 |
-|Yi Shen         |                       |                 |                 |
-|Dana Short      |                       |                 |                 |
-|D. Richard Smith|                       |    glossary     |                 |
-|Yiguo Sun       |                       |                 |                 |
+|Karl Samaha     | sin(x)                      |     interview(s)|                 |
+|Yi Shen         |       sort(x)                |                 |                 |
+|Dana Short      |              log_10(x)         |                 |                 |
+|D. Richard Smith|               e^x        |    glossary     |                 |
+|Yiguo Sun       |             10^x          |                 |                 |
