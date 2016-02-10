@@ -1,11 +1,10 @@
 |Picture| |
 |---|---|
-|Name| |
+|Archetype| |
+|Description (name, age, [gender, implied via pronouns])| |
 |Gender| |
 |Age| |
 |Occupation| |
-|Description| |
-|Goal(s)| |
 |Task(s)| |
-|Attribute(s)| |
+|Preference(s)| |
 |Need(s)| |
