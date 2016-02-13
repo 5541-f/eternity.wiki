@@ -14,7 +14,7 @@
 |Member Name     |Transcendental Function|Iteration 1 Tasks|Iteration 2 Tasks|
 |----------------|-----------------------|-----------------|-----------------|
 |Karl Samaha     | sin(x)                      |     interview(s)|                 |
-|Yi Shen         |       sort(x)                |                 |                 |
+|Yi Shen         |       sqrt(x)                |                 |                 |
 |Dana Short      |              log_10(x)         |                 |                 |
 |D. Richard Smith|               e^x        |    glossary     |                 |
 |Yiguo Sun       |             10^x          |                 |                 |
