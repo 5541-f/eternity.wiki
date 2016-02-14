@@ -1,0 +1,7 @@
+|Image| <img src="http://columbiamovers.com/wp-content/uploads/2015/09/img-guy-backpack.png" height="500" width="350"><br>The engineering student  |
+|---|---|
+| Name  |  Jonathan |
+| Description  |  Jonathan is currently undergoing his first year of mechanical engineering at Concordia. University was a big leap for him and he is somewhat overwhelmed by all of the work being thrown at him. His assignments are especially long, requiring several hours of number crunching and deriving equations. He considers himself quite tech-savvy, having built his own computer and was part of a robotics club in high school. He plays a lot of video games and lag drives him absolutely crazy. He does not get out of the house much unless it's to go to school and rarely plays any type of sport. Being a generally lazy person, he always tries to find the easiest and shortest way to complete a task. |
+| Tasks |  - Completing assignments and writing exams throughout his entire bachelor's degree <br>-  Calculate how much money he still needs to acquire to purchase in-game items |
+| Needs  |  - Most complex functions found on scientific calculators related to the engineering field|
+| Preferences| - A UI that is not too tiring on the eyes, since he uses his calculator for long periods at a time<br> - A calculator that would allow him to input a long equation in one step for faster computing <br>   |
