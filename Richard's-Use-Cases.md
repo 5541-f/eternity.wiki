@@ -8,7 +8,7 @@
 |Negation|- can only be added to sequence of digits <br />- adds a space to show difference from '-' operator <br />- backspace should remove space and '-' <br />- can be removed
 |Operators|- can only be adde after a digit, ')', or '^' <br />- execute should close any remaining open with 0
 |Digits|- can only be added after operator, '(', or '^'
-|Function|- can only be added after operator, '(', or '^' <br />- increments parentheses depth count
+|Functions|- can only be added after operator, '(', or '^' <br />- increments parentheses depth count
 |Clear|- Set Pre/Cur to default
 |Clear Expression|- Set Cur to default
 |Backspace|- Remove 1 character at a time from current <br />- Remove '-' and space with last digit <br />- If current is empty, display 0 <br />- should remove function and ( accordingly
