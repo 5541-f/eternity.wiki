@@ -14,3 +14,25 @@
 |Use of clear expression (CE)| - Current is set to empty and displays 0
 |Use of backspace| - Erase current expression 1 character at a time
 |Errors| - Display ERROR in current and description in previous, reset both empty
+
+Pre - 
+Cur - 
+(	- can only be added after an operator, '(' or '^'
+	- increments parentheses depth count
+	- execute should close any remaining open
+)	- can only be added after a digit while parentheses depth > 0
+	- decrements parentheses depth count
+.	- can only be added after a digit
+	- can not be added twice to same sequence of digits
+Neg	- can only be added to sequence of digits
+	- adds a space to show difference from '-' operator
+	- backspace should remove space and '-'
+Opr - can only be adde after a digit, ')', or '^'
+	- execute should close any remaining open with 1 for '*/%' and 0 for '+-'
+Dgt - can only be added after operator, '(', or '^'
+Fcn - can only be added after operator, '(', or '^'
+	- increments parentheses depth count
+C	- 
+CE	- 
+BS	- 
+Exe - 
