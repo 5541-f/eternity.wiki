@@ -1,5 +1,7 @@
 |Use Case|Description|
 |---|---|
+|Current Expression|
+|Previous Expression|
 |Use of point| - Should only be used once between operators (inc. [^$]) <br /> - If left hanging should be closed with zero before execute or operator
 |Use of left parenthesis| - If preceeded by a digit, should have a * appended first <br /> - Use should be counted, including use by a function
 |Use of right parenthesis| - Should only be use if a number or expression occurs before closest LP <br /> - Should only be added if open parenthesis count > 0 <br /> - 0 and/or ')' should be added on execute if either/both conditions are violated on execute
