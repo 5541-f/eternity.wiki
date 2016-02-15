@@ -15,8 +15,10 @@
 |Use of backspace| - Erase current expression 1 character at a time
 |Errors| - Display ERROR in current and description in previous, reset both empty
 
-Pre - 
-Cur - 
+Pre	- Default set to empty
+	- Default displays empty
+Cur	- Default set to empty
+	- Default displays 0
 (	- can only be added after an operator, '(' or '^'
 	- increments parentheses depth count
 	- execute should close any remaining open
@@ -32,7 +34,9 @@ Opr - can only be adde after a digit, ')', or '^'
 Dgt - can only be added after operator, '(', or '^'
 Fcn - can only be added after operator, '(', or '^'
 	- increments parentheses depth count
-C	- 
-CE	- 
-BS	- 
-Exe - 
+C	- Set Pre/Cur to default
+CE	- Set Cur to default
+BS	- Remove 1 character at a time
+	- Remove '-' and space with last digit
+	- If current is empty, display 0
+Exe	- 
