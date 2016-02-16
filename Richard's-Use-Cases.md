@@ -1,7 +1,7 @@
 |Use Case|Description
 |---|---
-|Previous Equation|- Default set to 0 <br />- Default displays empty <br />- Scrollable vertically <br />- Long press opens prompt to copy to current
-|Current Equation|- Default set to empty <br />- Default displays 0 <br />- Scrollable horizontally
+|Previous Expression|- Default set to 0 <br />- Default displays empty <br />- Scrollable vertically <br />- Long press opens prompt to copy to current
+|Current Expression|- Default set to empty <br />- Default displays 0 <br />- Scrollable horizontally
 |(|- can only be added after an operator, '(' or '^' <br />- increments parentheses depth count <br />- execute should close any remaining open
 |)|- can only be added after a digit or ')' while parentheses depth > 0 <br />- decrements parentheses depth count
 |.|- can only be added after a digit <br />- can not be added twice to same sequence of digits
