@@ -6,8 +6,8 @@
 |)|- can only be added after a digit or ')' while parentheses depth > 0 <br />- decrements parentheses depth count
 |.|- can only be added after a digit <br />- can not be added twice to same sequence of digits
 |Negation|- can only be added to sequence of digits <br />- adds a space to show difference from '-' operator <br />- backspace should remove space and '-' <br />- can be removed
-|Operators|- can only be adde after a digit, ')', or '^' <br />- execute should close any remaining open with 0
-|Digits|- can only be added after operator, '(', or '^'
+|Operators|- can only be added after a digit, ')', or '^' <br />- execute should close any remaining open with 0
+|Digits|- can only be added after digit, operator, '(', or '^'
 |Functions|- can only be added after operator, '(', or '^' <br />- increments parentheses depth count
 |Clear|- Set Pre/Cur to default
 |Clear Expression|- Set Cur to default
