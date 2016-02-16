@@ -1,4 +1,4 @@
-#Glossary  
+##Glossary  
 Domain: A field of study that defines a set of common requirements, terminology, and functionality for any software.  
 Git: A widely used distributed revision control system for software development.  
 GitHub: A web-based Git repository hosting service.  
