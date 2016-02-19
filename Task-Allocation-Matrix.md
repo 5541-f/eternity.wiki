@@ -16,5 +16,5 @@
 |Karl Samaha     | sin(x)                      |     interview(s), glossary |                 |
 |Yi Shen         |       sqrt(x)                |                 |                 |
 |Dana Short      |              log_10(x)         |                 |                 |
-|D. Richard Smith|               e^x        |    glossary     |                 |
+|D. Richard Smith|               e^x        |    Implementation, Testing     |                 |
 |Yiguo Sun       |             10^x          |                 |                 |
