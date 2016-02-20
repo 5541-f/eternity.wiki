@@ -13,7 +13,7 @@
 
 |Member Name     |Transcendental Function|Iteration 1 Tasks|Iteration 2 Tasks|
 |----------------|-----------------------|-----------------|-----------------|
-|Karl Samaha     | sin(x)                      |     interview(s), glossary |                 |
+|Karl Samaha     | sin(x)                      |     interview, glossary, use cases |                 |
 |Yi Shen         |       sqrt(x)                |                 |                 |
 |Dana Short      |              log_10(x)         |                 |                 |
 |D. Richard Smith|               e^x        |    Implementation, Testing     |                 |
