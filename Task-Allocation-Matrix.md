@@ -17,4 +17,4 @@
 |Yi Shen         |       sqrt(x)                |                 |                 |
 |Dana Short      |              log_10(x)         |                 |                 |
 |D. Richard Smith|               e^x        |    Implementation, Testing     |                 |
-|Yiguo Sun       |             10^x          |                 |                 |
+|Yiguo Sun       |             10^x         |   Meeting minutes, Design and conduct Interview, Glossary, Persona, Coding          |                 |
