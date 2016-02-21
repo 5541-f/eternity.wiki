@@ -1,7 +1,8 @@
 ##Details Responsibilities
-
+### TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
 ### Course: COMP 5541
 ### Team: F
+### Winter 2016
 
 |Member Name     |Detail Responsibilities     |
 |----------------|-----------------|
