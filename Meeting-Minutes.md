@@ -1,60 +1,43 @@
-TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
+TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING<br>
+ Course: COMP 5541<br>
+ WINTER 2016<br>
+####Team F----Meeting Minutes
 
+Update Data：2016-02-19<br>
 
-
-Team F----Meeting Minutes
-
-                             Group:             Team F
-                             Edited by:        Karl Samaha
-                                                       Yi Shen
-                                                       Dana Short
-                                                       D.Richard Smith
-                                                       Yiguo Sun
-
-
-                            Update Data：2016-02-19
-
- 
-
-Index
-1st Meeting Jan, 24, 2016
-2nd Meeting Jan.26, 2016
-3rd Meeting Jan.31, 2016
-4th Meeting Feb.02, 2016
+####Index
+1st Meeting Jan, 24, 2016<br>
+2nd Meeting Jan.26, 2016<br>
+3rd Meeting Jan.31, 2016<br>
+4th Meeting Feb.02, 2016<br>
 5th Meeting Feb.09, 2016
-6th Meeting Feb.16, 2016
+6th Meeting Feb.16, 2016<br>
 
+####1st Meeting
+*Meeting Number:1st	Meeting Place:	Website of Slack	Meeting Date:	Jan.20, 2016<br>
+Members	Present:	 
+Smith<br>	
+Karl <br>
+Samaha	<br>				
+Dana Short<br>						
+D.Richard <br>
+Smith	<br>	
+Facilitator:	D.Richard <br>
+Recorder:	Karl <br>
+Start time: 11am    ----End Time:	12:30<br>
 
+*Purpose:	1.	Team F create Team space in Slack.  Team members will use Slack to communicate each other, and post some suggestions for this project.<br> 
+2.	Introduce each other.<br>
+3.	Brief discuss the project and individual interesting.<br>
 
+*Agenda (Structured List of Items):	1 2nd meeting on Jan. 26, 2016<br> 
+2  Initial sync-up and discussion of preferences for project<br> 
 
- 
- 
-TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
-Meeting Minutes for Team F
-Meeting Number:	1st	Meeting Place:	Website of Slack	Meeting Date:	Jan.20, 2016
-
-Members	Present:	Not Present:	Facilitator:	D.Richard  
-Smith	Start Time:	
-Karl 
-Samaha	Yes					
-    Dana Short	Yes					
-D.Richard  
-Smith	Yes		Recorder:	Karl 
-Samaha	End Time:	
-    Yi Shen	Yes					
-    Yiguo Sun	Yes					
-
-Purpose:	1.	Team F create Team space in Slack.  Team members will use Slack to communicate each other, and post some suggestions for this project. 
-2.	Introduce each other.
-3.	Brief discuss the project and individual interesting.
-Agenda (Structured List of Items):	1 2nd meeting on Jan. 26, 2016
-2  Initial sync-up and discussion of preferences for project
-
-Approval of Minutes:	1.	Slack for team communication
-https://gradcs.slack.com/messages/5541-team-f/files/
-2.	GitHub for code and wiki hosting:
- https://github.com/5541-f/eternity/wiki/Weekly-Minutes
-3.	 Java as implementation language
+*Approval of Minutes:	1.	Slack for team communication<br> 
+https://gradcs.slack.com/messages/5541-team-f/files/<br> 
+2.	GitHub for code and wiki hosting:<br> 
+ https://github.com/5541-f/eternity/wiki/Weekly-Minutes<br> 
+3.	 Java as implementation language<br> 
 
 
  
