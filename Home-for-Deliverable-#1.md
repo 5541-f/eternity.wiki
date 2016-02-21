@@ -9,7 +9,7 @@
 * D. Richard Smith
 * Yiguo Sun
 
-[[List of select function| ]]
+[[List of select function| Selected Functions]]
 
 [[Personas| ]]
 
