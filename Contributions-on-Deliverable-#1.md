@@ -1,8 +1,8 @@
 ##Contributions on Deliverable #1
-### TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
-### Course: COMP 5541
-### Team: F
-### Winter 2016
+## TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
+## Course: COMP 5541
+## Team: F
+## Winter 2016
 
 |Member Name     |Details of Contributions  |
 |----------------|-----------------|
