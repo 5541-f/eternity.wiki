@@ -9,7 +9,7 @@
 |Yi Shen         |      User interface           |   Java              |
 |Dana Short      |                 |                 |
 |D. Richard Smith|                 |                 |
-|Yiguo Sun       |                 |                 |
+|Yiguo Sun       | Project Manage(PMP), Algorithm, Interview Analysis                  |                 |
 
 |Member Name     |Transcendental Function|Iteration 1 Tasks|Iteration 2 Tasks|
 |----------------|-----------------------|-----------------|-----------------|
