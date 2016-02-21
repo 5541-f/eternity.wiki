@@ -19,7 +19,7 @@
 
 [[Initial Set of Use Case| Use Cases  ]]
 
-[[??Outline of the Strategy|      ]]
+[[##PLEASE FILL Outline of the Strategy|  Outline of the Strategy    ]]
 
 [[Glossary|glossary]]
 
