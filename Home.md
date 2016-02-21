@@ -6,14 +6,29 @@
 * D. Richard Smith
 * Yiguo Sun
 
+[[List of select function| ]]
+
+[[Personas| ]]
+
+[[Interview Questions|Final Interview Questions]]
+
+[[??Interview Questions with Answers|   ]]
+
+[[Initial Set of Use Case| Use Cases  ]]
+
+[[??Outline of the Strategy|      ]]
+
 [[Glossary|glossary]]
 
 [[Interests and Skills for Task Allocation|task-allocation-matrix]]
 
-[[Role and Responsibilities|Role and Responsibilities]]
-
 [[Meeting Minutes|Meeting Minutes]]
 
 [[Weekly Minutes|weekly-minutes]]
+
+[[Role and Responsibilities|Role and Responsibilities]]
+
+[[Details of Contributions|Details of Contributions]]
+
 
 <a href="https://onedrive.live.com/redir?resid=5AF1A699246CCCF1!3754&authkey=!ABaQPp7YbH-cwUk&ithint=file%2cdocx">Link to Report</a>
