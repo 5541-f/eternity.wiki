@@ -10,4 +10,4 @@
 |Yi Shen         |-Search the different functions and interfaces of various calculators<br>-Search in detail of the SquareRoot function in calculator<br>- Create code of squareRoot function<br>-Conduct interview and Create Personas      |  
 |Dana Short      |    |                
 |D. Richard Smith|      |                 
-|Yiguo Sun       |      |
+|Yiguo Sun       | -Study interview questions and conduct two interviews <br>-Finish every meeting memo and reach Meeting Minutes<br>-study and code Ten Power function <br> <br>   |
