@@ -1,6 +1,10 @@
-
+TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
+#### Course: COMP 5541
+#### WINTER 2016
 
 Role and Responsibilities
+
+
 D.Richard Smith (team leader)
 -- Schedule the whole picture for the project
 --Propose and decide any decision based on team’s consensus 
