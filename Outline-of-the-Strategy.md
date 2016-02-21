@@ -2,7 +2,7 @@ TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING<br>
 Course: COMP 5541<br>
 WINTER 2016<br>
 #### Outline of the Strategy
-*(Here is the brief description, more details, please check documentary)
+*(Here is the brief description, For more details, please check documentary)
 
 
 #### Algorithm and Decisions Making
