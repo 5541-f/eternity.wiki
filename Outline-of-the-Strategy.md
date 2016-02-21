@@ -16,7 +16,8 @@ WINTER 2016<br>
 |Yiguo Sun       |             10^x         |     π^x         |                 |
 
 
-<br>#### Algorithm and Decisions Making
+<br>
+#### Algorithm and Decisions Making
 
 |Member Name     |selected Function|Algorithm |Decisions Making|
 |----------------|-----------------------|-----------------|-----------------|
@@ -28,7 +29,8 @@ WINTER 2016<br>
 
 
 
-<br>#### Test results and Instructions on how to run the program
+<br>
+#### Test results and Instructions on how to run the program
 
 |Member Name     |Transcendental Function|Test results|Instructions on how to run the program|
 |----------------|-----------------------|-----------------|-----------------|
