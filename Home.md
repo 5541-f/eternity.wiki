@@ -1,5 +1,8 @@
-#### COMP 5541 - Winter 2016
-##### Team F:
+#### TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
+#### Course: COMP 5541
+#### Winter 2016
+##### Team F
+#### Team members names
 * Karl Samaha
 * Yi Shen
 * Dana Short
