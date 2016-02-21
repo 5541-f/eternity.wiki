@@ -14,6 +14,8 @@ WINTER 2016<br>
 |Dana Short      |              log_10(x)         |       loge(x) = ln(x)           |                 |
 |D. Richard Smith|               e^x        |   sinh(x) XOR cosh(x) XOR tanh(x)       |                 |
 |Yiguo Sun       |             10^x         |     π^x         |                 |
+
+
 #### Algorithm and Decisions Making
 
 |Member Name     |selected Function|Algorithm |Decisions Making|
@@ -23,6 +25,7 @@ WINTER 2016<br>
 |Dana Short      |              log_10(x)         |                 |                 |
 |D. Richard Smith|               e^x        |         |                 |
 |Yiguo Sun       |             10^x         |             |                 |
+
 
 
 #### Test results and Instructions on how to run the program
