@@ -23,4 +23,4 @@ WINTER 2016<br>
 |Yi Shen         |       sqrt(x)                |                 |                 |
 |Dana Short      |              log_10(x)         |                 |                 |
 |D. Richard Smith|               e^x        |         |                 |
-|Yiguo Sun       |             10^x         |input Pi:1385.455731367011, input-Pi: 7.217841590747279e-4              |                 |
+|Yiguo Sun       |             10^x         |          |                 |
