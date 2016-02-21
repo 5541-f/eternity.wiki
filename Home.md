@@ -11,7 +11,7 @@
 
 [[List of select function| Selected Functions]]
 
-[[Personas| ]]
+[[Personas| Personas All]]
 
 [[Interview Questions|Final Interview Questions]]
 
