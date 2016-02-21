@@ -1,4 +1,4 @@
-## Role and Responsibilities
+##Details Responsibilities
 
 ### Course: COMP 5541
 ### Team: F
