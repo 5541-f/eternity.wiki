@@ -16,24 +16,24 @@ Update Data：2016-02-19<br>
 ####1st Meeting
 *Meeting Number:1st	Meeting Place:	Website of Slack	Meeting Date:	Jan.20, 2016<br>
 Members	Present:	 
-Smith<br>	
-Karl <br>
-Samaha	<br>				
-Dana Short<br>						
+Smith<br>Karl <br>Samaha	<br>Dana Short<br>						
 D.Richard <br>
 Smith	<br>	
 Facilitator:	D.Richard <br>
 Recorder:	Karl <br>
 Start time: 11am    ----End Time:	12:30<br>
 
-*Purpose:	1.	Team F create Team space in Slack.  Team members will use Slack to communicate each other, and post some suggestions for this project.<br> 
+*Purpose:	
+1.	Team F create Team space in Slack.  Team members will use Slack to communicate each other, and post some suggestions for this project.<br> 
 2.	Introduce each other.<br>
 3.	Brief discuss the project and individual interesting.<br>
 
-*Agenda (Structured List of Items):	1 2nd meeting on Jan. 26, 2016<br> 
+*Agenda (Structured List of Items):<br>	
+1 2nd meeting on Jan. 26, 2016<br> 
 2  Initial sync-up and discussion of preferences for project<br> 
 
-*Approval of Minutes:	1.	Slack for team communication<br> 
+*Approval of Minutes:	<br>
+1.	Slack for team communication<br> 
 https://gradcs.slack.com/messages/5541-team-f/files/<br> 
 2.	GitHub for code and wiki hosting:<br> 
  https://github.com/5541-f/eternity/wiki/Weekly-Minutes<br> 
@@ -41,142 +41,153 @@ https://gradcs.slack.com/messages/5541-team-f/files/<br>
 
 
  
-TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
-Meeting Minutes for Team F
-Meeting Number:	2nd	Meeting Place:	Hall Building Rm843	Meeting Date:	Jan.26,2016
 
-Members	Present:	Not Present:	Facilitator:	Karl 
-Samaha	Start Time:	20:25
-Karl 
-Samaha	Yes					
-    Dana Short	Yes					
-D.Richard  
-Smith	Yes		Recorder:	Yiguo Sun	End Time:	21:50
-    Yi Shen	Yes					
-    Yiguo Sun	Yes					
+####Meeting Number:	2nd	
 
-Purpose:	1 Team member discussed tasks and analysis individual assignments.
-2 Focus on the interview design.
-3 Suppose some questions for interview.
+Meeting Place:	Hall Building Rm843	Meeting Date:	Jan.26,2016
+
+Members	Present:<br>
+Samaha<br>	
+Karl<br> 
+Samaha<br>						
+Dana Short<br>						
+D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Facilitator:	Karl      Recorder:	Yiguo Sun<br>	
+Start Time:	20:25    End Time:	21:50<br>				
+
+*Purpose:<br>	
+1 Team member discussed tasks and analysis individual assignments.<br>
+2 Focus on the interview design.<br>
+3 Suppose some questions for interview.<br>
 4 Think about how select the pilot and interviewee
 5 Make constant communication on Slack and Skype.
 
-Agenda (Structured List of Items):	1 Discuss the interview question
-2 Elect the team leader
-3 Share the calculator opinion. 
-4 Little discuss functions of calculator.
-5 Discuss questions, this Sunday night 9pm, meeting by skype
+*Agenda (Structured List of Items):<br>	
+1 Discuss the interview question<br>
+2 Elect the team leader<br>
+3 Share the calculator opinion. <br>
+4 Little discuss functions of calculator.<br>
+5 Discuss questions, this Sunday night 9pm, meeting by skype<br>
 
-Approval of Minutes:	1 Select Dick as the 1st team leader.
+*Approval of Minutes:	
+1 Select Dick as the 1st team leader.
 2 Distribute the tasks about interview questions.
 3 Team members will propose questions and upload on Github.
 4 Next web meeting will on this Sunday, 9pm.
 
  
-TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
-Meeting Minutes for Team F
+#### 3rd Meeting
 Meeting Number:	3rd	Meeting Place:	Skype	Meeting Date:	Jan,31
 
-Members	Present:	Not Present:	Facilitator:	Karl 
-Samaha	Start Time:	9pm
-Karl 
-Samaha	Yes					
-    Dana Short		No				
-D.Richard  
-Smith	Yes		Recorder:	Yiguo Sun	End Time:	10:40pm
-    Yi Shen	Yes					
-    Yiguo Sun	Yes					
+Members	Present:<br>
+Samaha<br>	
+Karl<br> 
+Samaha<br>												
+D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Facilitator:	Karl      Recorder:	Yiguo Sun<br>	
+Start Time:	9pm       End Time:	10:40pm<br>
+									
 
-Purpose:	1 Ask everyone download the proposed interview question.
-2 Discussion about question.
-3 Decide interview question based on the IEEE interview requirement. 
-Agenda (Structured List of Items):	1 Print 1st version of interview question on Feb.2, 2016
-2 If get consensus, Karl will do first interview pilot during next weekend.
-Approval of Minutes:	1 Some questions are decided and included in interview.
-2 Before Feb.2, everybody will send final opinion if disagree primary one.
-3 Select different persons as interviewee. 
+*Purpose:<br>	
+1 Ask everyone download the proposed interview question.<br>
+2 Discussion about question.<br>
+3 Decide interview question based on the IEEE interview requirement.<br> 
+
+*Agenda (Structured List of Items):<br>	
+1 Print 1st version of interview question on Feb.2, 2016<br>
+2 If get consensus, Karl will do first interview pilot during next weekend.<br>
+Approval of Minutes:	1 Some questions are decided and included in interview.<br>
+2 Before Feb.2, everybody will send final opinion if disagree primary one.<br>
+3 Select different persons as interviewee.<br> 
 
  
-TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
-Meeting Minutes for Team F
+####4th Meeting
 Meeting Number:	4th	Meeting Place:	Hall Rm543	Meeting Date:	Feb.2
 
-Members	Present:	Not Present:	Facilitator:	Yiguo	Start Time:	20:30
-Karl 
-Samaha	Yes					
-    Dana Short	Yes					
-D.Richard  
-Smith	Yes		Recorder:	Dana Short	End Time:	21:45
-    Yi Shen	Yes					
-    Yiguo Sun	Yes					
+Members	Present:<br>
+Samaha<br>	
+Karl<br> 
+Samaha<br>
+Dana	<br>											
+D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Facilitator:	Karl      Recorder:	Yiguo Sun<br>	
+Start Time:	20:30       End Time:	21.:45<br>
+		
 
-Purpose:	1 Decide the interview questions and print
-2 Karl will finish one interview as a pilot tonight
-3 Yiguo will finish two interviews before next meeting
-4 Primary discuss algorithm of function in this project
-5 Booking study room for next meeting, Feb.9, 2016
+*Purpose:<br>	
+1 Decide the interview questions and print<br>
+2 Karl will finish one interview as a pilot tonight<br>
+3 Yiguo will finish two interviews before next meeting<br>
+4 Primary discuss algorithm of function in this project<br>
+5 Booking study room for next meeting, Feb.9, 2016<br>
 
-Agenda (Structured List of Items):	1 Tonight : finish the pilot interview
-2 Before next meeting: finish interview
-3 Next meeting: discuss interview
-Approval of Minutes:	1 Print Interview.
-2 Assign interview tasks to members.
-3 Prepare next meeting for discuss the interview results.
-
- 
-TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
-Meeting Minutes for Team F
-Meeting Number:	5th	Meeting Place:	LB249-1	Meeting Date:	Feb.9,2016
-
-Members	Present:	Not Present:	Facilitator:	D.Richard  
-Smith	Start Time:	20:45
-Karl 
-Samaha	Yes					
-    Dana Short	Yes					
-D.Richard  
-Smith	Yes		Recorder:	Yiguo Sun	End Time:	23:10
-    Yi Shen	Yes					
-    Yiguo Sun	Yes					
-
-Purpose:	1 Analyze interview 
-2 Make user modeling
-3 Make user case modeling
-4 Collect interview results
-5 Decide personal calculator function for design
-6 Analyze pilot interview
-
-Agenda (Structured List of Items):	1 Finish interview and decide the function design. 
-2 Assign the UM, UCM tasks.
-3 Discuss the function for calculator based on interview results.
-Approval of Minutes:	1 Decide the function design, and assign to individual task.
-2 Prepare the codes, provide decision make.
-3 Finish individual personas.
+*Agenda (Structured List of Items):<br>	
+1 Tonight : finish the pilot interview<br>
+2 Before next meeting: finish interview<br>
+3 Next meeting: discuss interview<br>
+*Approval of Minutes:<br>	1 Print Interview.<br>
+2 Assign interview tasks to members.<br>
+3 Prepare next meeting for discuss the interview results.<br>
 
  
-TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
+#### 5th Meeting
+
+Meeting Number:	5th	Meeting Place:	LB249-1	Meeting Date:	Feb.9,2016<br>
+
+Members	Present:<br>
+Samaha<br>	
+Karl<br> 
+Samaha<br>
+Dana	<br>											
+D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Facilitator:	Richard      Recorder:	Yiguo Sun<br>	
+Start Time:	20:45       End Time:	23:10<br>
+					
+
+*Purpose:	
+1 Analyze interview <br>
+2 Make user modeling<br>
+3 Make user case modeling<br>
+4 Collect interview results<br>
+5 Decide personal calculator function for design<br>
+6 Analyze pilot interview<br>
+
+*Agenda (Structured List of Items):<br>	
+1 Finish interview and decide the function design.<br> 
+2 Assign the UM, UCM tasks.<br>
+3 Discuss the function for calculator based on interview results.<br>
+*Approval of Minutes:<br>	
+1 Decide the function design, and assign to individual task.<br>
+2 Prepare the codes, provide decision make.<br>
+3 Finish individual personas.<br>
+
+ 
+####6th Meeting
 Meeting Minutes for Team F
 Meeting Number:	6th	Meeting Place:	Hall 6 floor	Meeting Date:	Feb.16,2016
 
-Members	Present:	Not Present:	Facilitator:	D.Richard  
-Smith	Start Time:	19:45
-Karl 
-Samaha	Yes					
-    Dana Short	Yes					
-D.Richard  
-Smith	Yes		Recorder:	Yiguo Sun	End Time:	20:10
-    Yi Shen	Yes					
-    Yiguo Sun	Yes					
+Members	Present:<br>
+Samaha<br>	
+Karl<br> 
+Samaha<br>
+Dana	<br>											
+D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Facilitator:	Richard      Recorder:	Yiguo Sun<br>	
+Start Time:	19:45      End Time:	20:10<br>
+ 
 
-Purpose:	1 Brief discuss the mid-term test
-2 Assign the tasks for the 1st assignment submission.
-3 Risk analysis for individual code part. 
-4 Implement Functions
-5 Implement Core UI (Prototype)
-6 Implement Tests (Functions)
-Agenda (Structured List of Items):	1 Before Feb.19, upload the file of Role and Responsibilities
-2 Prepare documentary and send to Dick before Feb 22
+*Purpose:	
+1 Brief discuss the mid-term test<br>
+2 Assign the tasks for the 1st assignment submission.<br>
+3 Risk analysis for individual code part. <br>
+4 Implement Functions<br>
+5 Implement Core UI (Prototype)<br>
+6 Implement Tests (Functions)<br>
+*Agenda (Structured List of Items):<br>	1 Before Feb.19, upload the file of Role and Responsibilities<br>
+2 Prepare documentary and send to Dick before Feb 22<br>
 
-Approval of Minutes:	1 Finish the documentary before Feb 22.
-2 Upload Codes and explain decision individually. 
+*Approval of Minutes:<br>	
+1 Finish the documentary before Feb 22.<br>
+2 Upload Codes and explain decision individually. <br>
 
 
