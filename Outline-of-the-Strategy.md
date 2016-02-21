@@ -5,6 +5,15 @@ WINTER 2016<br>
 *(Here is the brief description, For more details, please check documentary)
 
 
+#### Selected function reason
+
+|Member Name     |selected Function|Not choosen |Decisions Making|
+|----------------|-----------------------|-----------------|-----------------|
+|Karl Samaha     | sin(x)                      |     cos(x)  |                 |
+|Yi Shen         |       sqrt(x)                |   σ (Standard Deviation)          |                 |
+|Dana Short      |              log_10(x)         |       loge(x) = ln(x)           |                 |
+|D. Richard Smith|               e^x        |   sinh(x) XOR cosh(x) XOR tanh(x)       |                 |
+|Yiguo Sun       |             10^x         |     π^x         |                 |
 #### Algorithm and Decisions Making
 
 |Member Name     |selected Function|Algorithm |Decisions Making|
