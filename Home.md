@@ -28,7 +28,7 @@
 
 [[Role and Responsibilities|Role and Responsibilities]]
 
-[[Details of Contributions|Details of Contributions]]
+[[Details of Contributions|Details of Contributions on Deliverable #1]]
 
 
 <a href="https://onedrive.live.com/redir?resid=5AF1A699246CCCF1!3754&authkey=!ABaQPp7YbH-cwUk&ithint=file%2cdocx">Link to Report</a>
