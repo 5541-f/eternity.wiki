@@ -1,6 +1,6 @@
 TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
-## Course: COMP 5541
-## WINTER 2016
+#### Course: COMP 5541
+#### WINTER 2016
 
 
                              Group:             Team F
@@ -16,12 +16,12 @@ TOOLS AND TECHNIQUES FOR SOFTWARE ENGINEERING
 
  
 
-##Content Index
+####Content Index
 Glossary	1
 Glossary Updates History	5
  
  
-##Glossary
+####Glossary
 
 Accuracy: The capability of the software product to provide the right or agreed results or effects with the needed degree of precision
 
@@ -108,6 +108,6 @@ User-Interface (UI): Everything designed for the purpose of a user to interact w
 Wiki: A piece of server software that allows users to freely create and edit Web page content using any Web browser.
 
 
-##Glossary Updates History
+####Glossary Updates History
 
 --Established on 2016-02-02         Reviewed by Karl<br >-- 1st update:        2016-02-09         Reviewed by Yi<br >-- 2nd update:       2016-02-16         Reviewed by Dana<br >--3rd update:        2016-02-18         Reviewed by Dick<br >--4th update:        2016-02-20         Reviewed by Yiguo
