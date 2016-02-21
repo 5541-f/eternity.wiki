@@ -16,9 +16,7 @@ Update Data：2016-02-19<br>
 ####1st Meeting
 *Meeting Number:1st	Meeting Place:	Website of Slack	Meeting Date:	Jan.20, 2016<br>
 Members	Present:	 
-Smith<br>Karl <br>Samaha	<br>Dana Short<br>						
-D.Richard <br>
-Smith	<br>	
+Karl<br>Dana Short<br>D.Richard <br> Yi Shen <br>Yiguo Sun<br>
 Facilitator:	D.Richard <br>
 Recorder:	Karl <br>
 Start time: 11am    ----End Time:	12:30<br>
@@ -47,11 +45,7 @@ https://gradcs.slack.com/messages/5541-team-f/files/<br>
 Meeting Place:	Hall Building Rm843	Meeting Date:	Jan.26,2016
 
 Members	Present:<br>
-Samaha<br>	
-Karl<br> 
-Samaha<br>						
-Dana Short<br>						
-D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Karl<br>Dana Short<br>D.Richard <br> Yi Shen <br>Yiguo Sun<br>
 Facilitator:	Karl      Recorder:	Yiguo Sun<br>	
 Start Time:	20:25    End Time:	21:50<br>				
 
@@ -80,10 +74,7 @@ Start Time:	20:25    End Time:	21:50<br>
 Meeting Number:	3rd	Meeting Place:	Skype	Meeting Date:	Jan,31
 
 Members	Present:<br>
-Samaha<br>	
-Karl<br> 
-Samaha<br>												
-D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Karl<br>D.Richard <br> Yi Shen <br>Yiguo Sun<br>
 Facilitator:	Karl      Recorder:	Yiguo Sun<br>	
 Start Time:	9pm       End Time:	10:40pm<br>
 									
@@ -105,11 +96,7 @@ Approval of Minutes:	1 Some questions are decided and included in interview.<br>
 Meeting Number:	4th	Meeting Place:	Hall Rm543	Meeting Date:	Feb.2
 
 Members	Present:<br>
-Samaha<br>	
-Karl<br> 
-Samaha<br>
-Dana	<br>											
-D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Karl<br>Dana Short<br>D.Richard <br> Yi Shen <br>Yiguo Sun<br>
 Facilitator:	Karl      Recorder:	Yiguo Sun<br>	
 Start Time:	20:30       End Time:	21.:45<br>
 		
@@ -135,11 +122,7 @@ Start Time:	20:30       End Time:	21.:45<br>
 Meeting Number:	5th	Meeting Place:	LB249-1	Meeting Date:	Feb.9,2016<br>
 
 Members	Present:<br>
-Samaha<br>	
-Karl<br> 
-Samaha<br>
-Dana	<br>											
-D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Karl<br>Dana Short<br>D.Richard <br> Yi Shen <br>Yiguo Sun<br>
 Facilitator:	Richard      Recorder:	Yiguo Sun<br>	
 Start Time:	20:45       End Time:	23:10<br>
 					
@@ -167,12 +150,8 @@ Meeting Minutes for Team F
 Meeting Number:	6th	Meeting Place:	Hall 6 floor	Meeting Date:	Feb.16,2016
 
 Members	Present:<br>
-Samaha<br>	
-Karl<br> 
-Samaha<br>
-Dana	<br>											
-D.Richard <br> Yi Shen <br>Yiguo Sun<br>
-Facilitator:	Richard      Recorder:	Yiguo Sun<br>	
+Karl<br>Dana Short<br>D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Facilitator:	Yi Shen     Recorder:	Yiguo Sun<br>	
 Start Time:	19:45      End Time:	20:10<br>
  
 
