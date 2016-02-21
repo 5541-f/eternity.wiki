@@ -4,15 +4,23 @@ WINTER 2016<br>
 #### Outline of the Strategy
 
 
-|Member Name     |Transcendental Function|Algorithm|Decision making|Test results|Instructions on how to run the program|
-|----------------|-----------------------|-----------------|-----------------|-----------------|-----------------|
+#### Algorithm and Decisions Making
 
-|Karl Samaha     | sin(x)                      |     interview, glossary, use cases |                 |Iteration 2 Tasks|Iteration 2 Tasks|
+|Member Name     |selected Function|Algorithm |Decisions Making|
+|----------------|-----------------------|-----------------|-----------------|
+|Karl Samaha     | sin(x)                      |       |                 |
+|Yi Shen         |       sqrt(x)                |                 |                 |
+|Dana Short      |              log_10(x)         |                 |                 |
+|D. Richard Smith|               e^x        |         |                 |
+|Yiguo Sun       |             10^x         |             |                 |
 
-|Yi Shen         |       sqrt(x)                |    interview,Personas              |                 |                |                |
 
-|Dana Short      |              log_10(x)         |                 |                 |                |                |
+#### Test results and Instructions on how to run the program
 
-|D. Richard Smith|               e^x        |    Implementation, Testing     |                 |                |                |
-
-|Yiguo Sun       |             10^x         |           |                 |                |                |
+|Member Name     |Transcendental Function|Test results|Instructions on how to run the program|
+|----------------|-----------------------|-----------------|-----------------|
+|Karl Samaha     | sin(x)                      |       |                 |
+|Yi Shen         |       sqrt(x)                |                 |                 |
+|Dana Short      |              log_10(x)         |                 |                 |
+|D. Richard Smith|               e^x        |         |                 |
+|Yiguo Sun       |             10^x         |              |                 |
