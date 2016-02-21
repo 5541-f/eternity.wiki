@@ -44,8 +44,7 @@ WINTER 2016<br>
 | Name  |  Sarah |
 | Description  |  Sarah is in her final year of a biochemistry PhD at UBC.  She is a serious and meticulous worker who hates wasting time and enjoys both her research and teaching labs to undergraduate students.   Sarah uses her calculator most when working in the lab, doing many short and simple calculations for tasks like calculating the concentration of chemical solutions and doing unit conversions.  Because these calculations often take several steps, she prefers to be able to see the past several steps, or at least have access to a memory function.  She sometimes needs to use logarithmic and exponential functions in the lab.  Sarah uses more advanced functions and statistical calcuations for her research, but these are primarily done using statistical software on her desktop computer.  She is not intimidated or annoyed by having many other functions included on her calculator, and having them available is useful to her if she has an idea or wants to check something while she's in the lab and away from the office.|
 | Tasks | -using simple arithmetic for practical uses in her own or her students' lab: unit conversions, calculating concentrations <br />-demonstrating sample calculations for students' homework and helping them complete their own tasks <br />-occasionally using statistical functions for her research|
-| Needs  |  -scientific and statistical operators <br>
+| Needs  |  -scientific and statistical operators <br />
 -memory function|
-| Preferences| - be able to see each calculation in a multi-step computation <br>
--prefer to have too many functions that she won't use over needing one and finding that it's not there
-<br>|<br />
+| Preferences| - be able to see each calculation in a multi-step computation <br />
+-prefer to have too many functions that she won't use over needing one and finding that it's not there|<br />
