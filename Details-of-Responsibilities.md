@@ -7,7 +7,7 @@
 |Member Name     | Responsibilities     |
 |----------------|-----------------|
 |Karl Samaha     |    --Following the decision and draft plans and files<br />-- Define member roles and distribute tasks among team members<br />--Monitor the progress of project<br />--Do pilot interview<br />--Meeting facilitator at least one time <br> --Report: Use Cases section, Sine function implementation strategy|
-|Yi Shen         |      --Draft decision record<br />--Monitor the progress of project<br />--Meeting facilitator at least one time<br />--Discuss the interview questions and explore one interview<br />--Explore the interview <br>--Report: Testing section and Square Root function implementation strategy>
+|Yi Shen         |      --Draft decision record<br />--Monitor the progress of project<br />--Meeting facilitator at least one time<br />--Discuss the interview questions and explore one interview<br />--Explore the interview <br>--Report: Testing section and Square Root function implementation strategy
           |  
 |Dana Short      |   -- Check the file and prepare checklist<br />--Record meeting<br />--Suppose some interview questions<br />--Meeting facilitator at least one time<br />--Discuss the interview questions and explore one interview <br>--Report: Interviews and Logarithm function implementation strategy
               |                
