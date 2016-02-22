@@ -5,14 +5,17 @@ Reason:  The two functions (10^x  and π^x). Considering 10^x still needing π t
 2 10^x algorithms
 
 There are mainly two algorithms for calculate 10^x , one is Taylor Series, another is Exponential Function.
-The two methods shared the same parts:
-       ask user to input the number as the exponent;
-       if exponent is 1, return 10;
-       if exponent is 0, return 1;
-       if exponent is bigger than 0 and not equal to 1, will call base 10 power function, return result.
-       if exponent is smaller than 0, will transfer exponent= - exponent,  call base 10 power function by exponent , return 1/result.
+The two methods shared the same parts:<br>
+       ask user to input the number as the exponent;<br>
+       if exponent is 1, return 10;<br>
+       if exponent is 0, return 1;<br>
+       if exponent is bigger than 0 and not equal to 1, will call base 10 power function, return result.<br>
+       if exponent is smaller than 0, will transfer exponent= - exponent,  call base 10 power function by exponent , return 1/result.<br>
 
-Taylor Series:
+
+####Taylor Series:<br>
+
+
 import java.util.Scanner;
 
 public class powCaculatorTaylor {
@@ -69,7 +72,7 @@ public class powCaculatorTaylor {
 		return sum;
 	  }   
 
-Exponential Function
+####Exponential Function<br>
 public class powCaculatorE {
 
 	public static void main (String[] args){
@@ -114,9 +117,10 @@ public class powCaculatorE {
 	 }
 }
 
-Share parts: π algorithm and log10(x) algorithm
-For 10^x  algorithms, it needs log10(x) algorithm. Fort testing, it needs π algorithm. Considering Dana, another team member will code this function, so it will call log10(x) function from Dana’s code. 
-For testing by using π, I just simply use Leibniz formula algorithm by following “pinum” (but for team, Dick will standard π algorithm)for π and another straightly using 3.1415926545880506:
+Share parts: π algorithm and log10(x) algorithm<br>
+For 10^x  algorithms, it needs log10(x) algorithm. Fort testing, it needs π algorithm. Considering Dana, another team member will code this function, so it will call log10(x) function from Dana’s code.<br>
+ 
+For testing by using π, I just simply use Leibniz formula algorithm by following “pinum” (but for team, Dick will standard π algorithm)for π and another straightly using 3.1415926545880506:<br>
 
 public static double pinum(){
 		//LeibnizFormula
@@ -137,7 +141,7 @@ public static double pinum(){
 	        return pi;
 	 }
 
-Control algorithm by using Java Math.pow():
+Control algorithm by using Java Math.pow():<br>
 
 public class controlMethod {
 	public static void main(String[] args){
@@ -158,47 +162,50 @@ public class controlMethod {
 		System.out.println(t3-t1+ " ms");
 }
 }
-3 10^x algorithms selection. 
 
-3.1 Control methods by using  Math.pow():
-10^ -3.1415926545880506= 7.217841574156546E-4
-10^ -3.1415926545880506= 1385.4557345515816
-10^ Pi= 1385.4557345515816
-10^ -Pi= 7.217841574156546E-4
+####3 10^x algorithms selection. 
 
-3.2 without Pi algorithm
+####3.1 Control methods by using  Math.pow():<br>
+10^ -3.1415926545880506= 7.217841574156546E-4<br>
+10^ -3.1415926545880506= 1385.4557345515816<br>
+10^ Pi= 1385.4557345515816<br>
+10^ -Pi= 7.217841574156546E-4<br>
 
-Taylor Series:
-Exponent= 3.1415926545880506:
-10^ 3.1415926545880506 = 1385.4557345515823
-2251.0ms
-Exponent= -3.1415926545880506:
-10^ -3.1415926545880506 = 7.217841574156541E-4
-2973.0 ms
-Exponential Function
-Exponent= 3.1415926545880506
-10^ 3.1415926545880506 = 1385.4557514734279
-4797.0 ms
-Exponent= -3.1415926545880506
-10^ -3.1415926545880506 = 7.217841108300555E-4
-5028.0 ms
-3.3 with the same Pi algorithm :
+####3.2 without Pi algorithm<br>
 
-Taylor Series:
-Exponent=Pi and (-Pi):
-By using Pi to test 10^PI = 1385.4557345515823; 7913.0 ms
-By using Pi to test 10^-PI = 7.217841574156541E-4; 7866.0 ms
-Exponential Function:
-Exponent=Pi and (-Pi):
-By using Pi to test 10^PI = 1385.4557514734279; 10677.0 ms
-By using Pi to test 10^-PI = 7.217841485998403E-4; 10683.0 ms
+Taylor Series:<br>
+Exponent= 3.1415926545880506:<br>
+10^ 3.1415926545880506 = 1385.4557345515823<br>
+2251.0ms<br>
+Exponent= -3.1415926545880506:<br>
+10^ -3.1415926545880506 = 7.217841574156541E-4<br>
+2973.0 ms<br>
+
+Exponential Function<br>
+Exponent= 3.1415926545880506<br>
+10^ 3.1415926545880506 = 1385.4557514734279<br>
+4797.0 ms<br>
+Exponent= -3.1415926545880506<br>
+10^ -3.1415926545880506 = 7.217841108300555E-4<br>
+5028.0 ms<br>
+
+####3.3 with the same Pi algorithm :
+
+Taylor Series:<br>
+Exponent=Pi and (-Pi):<br>
+By using Pi to test 10^PI = 1385.4557345515823; 7913.0 ms<br>
+By using Pi to test 10^-PI = 7.217841574156541E-4; 7866.0 ms<br>
+
+Exponential Function:<br>
+Exponent=Pi and (-Pi):<br>
+By using Pi to test 10^PI = 1385.4557514734279; 10677.0 ms<br>
+By using Pi to test 10^-PI = 7.217841485998403E-4; 10683.0 ms<br>
 
 
 
-3.4 result table
-
-	Taylor Series	Exponential Function	Java Math.pow().
-Exponent	ms	results	ms	results	ms	results
+####3.4 result table<br>
+	        Taylor Series	         Exponential Function	       Java Math.pow().
+Exponent	ms	results	           ms	    results	        ms	 results
 without Pi 
 	exponent =+3.1415926545880506)	2251.0ms	1385.4557345515823	4797.0 ms
 	1385.4557514734279
@@ -213,8 +220,12 @@ With Pi
 	7.217841485998403E-4	7867.0 ms
 	7.217841574156546E-4
 
-From the result table, by comparing the accuracy and executing time cost, Taylor Series is better than Exponential Function. Even the best statement is using Java Math.pow().
-3.4 Instructions on how to run the program
-For this individual 10^X, just run and input the number, then get the result. 
+
+
+
+From the result table, by comparing the accuracy and executing time cost, Taylor Series is better than Exponential Function. Even the best statement is using Java Math.pow().<br>
+
+####3.4 Instructions on how to run the program<br>
+For this individual 10^X, just run and input the number, then get the result. <br>
 
 
