@@ -12,6 +12,11 @@ Update Data：2016-02-19<br>
 4th Meeting Feb.02, 2016<br>
 5th Meeting Feb.09, 2016
 6th Meeting Feb.16, 2016<br>
+7th Meeting Feb.23, 2016<br>
+8th Meeting Feb.29, 2016<br>
+9th Meeting March.15, 2016<br>
+10th Meeting March.22, 2016<br>
+11th Meeting March.29, 2016<br>
 
 ####1st Meeting
 *Meeting Number:1st	Meeting Place:	Website of Slack	Meeting Date:	Jan.20, 2016<br>
@@ -170,3 +175,85 @@ Start Time:	19:45      End Time:	20:10<br>
 2 Upload Codes and explain decision individually. <br>
 
 
+####8th Meeting
+Meeting Minutes for Team F
+Meeting Number:	8th	Meeting Place:	Slack Online	Meeting Date:	Feb. 29,2016
+
+Members	Present:<br>
+Karl<br>Dana Short<br>D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Facilitator:	Karl, Yi     Recorder:	Yiguo Sun<br>	
+Start Time:	18:30      End Time:	20:00<br>
+ 
+
+*Purpose:	
+1 check PPT<br>
+2 assign every pats that needed to finish<br>
+
+*Approval of Minutes:<br>	
+1 Finish 1st version tonight <br>
+2 send individaul part on Slack<br>
+
+
+
+####9th Meeting
+Meeting Minutes for Team F
+Meeting Number:	9th	Meeting Place:	Hall Rm543	Meeting Date:	March. 15,2016
+
+Members	Present:<br>
+Karl<br>Dana Short<br>D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Facilitator:	Dana, Richard,  Recorder:	 Yiguo <br>	
+Start Time:	20:15      End Time:	20:50<br>
+ 
+*Purpose:<br>
+1 Make sure everyone know how to install and use Android Studio<br>
+2 Check code and debugging for others<br>
+3 Brief discuss using GitHub<br>
+
+
+*Approval of Minutes:<br>	
+1 Test other functions by using Android Studio herself/hisself.<br>
+2 Learn how to use GitHub<br>
+3 Solve any question when using Android Studio next meeting.<br>
+
+
+
+
+####10th Meeting
+Meeting Minutes for Team F
+Meeting Number:	10th	Meeting Place:	Hall Rm543	Meeting Date:	March. 22,2016
+
+Members	Present:<br>
+Karl<br>Dana Short<br>D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Facilitator:	Yi, Richard,  Recorder:	Karl, Yiguo <br>	
+Start Time:	20:15      End Time:	20:45<br>
+ 
+*Purpose:<br>
+1 Make sure everyone know  to demo task by Android Studio。<br>
+2 Suggest everyone to learn Git Hub.<br>
+3 Make a appointment about show task to TA on March. 29.<br>
+4 Print the demo task evaluation paper. <br>
+
+
+*Approval of Minutes:<br>	
+1 Go to TA Lab now and make clear about demo task.<br>
+2 Make a appointment about show task to TA next week.<br>
+
+
+
+####11th Meeting
+Meeting Minutes for Team F
+Meeting Number:	11th	Meeting Place:	Hall Rm543	Meeting Date:	March. 29,2016
+
+Members	Present:<br>
+Karl<br>Dana Short<br>D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Facilitator:	Yiguo, Richard,  Recorder:	Yi，Dana、<br>	
+Start Time:	20:15      End Time:	20:30<br>
+ 
+*Purpose:<br>
+1 Make sure everyone know how to do demo task.<br>
+2 Brief discuss the tasks for next deliverable.<br>
+3 Success in the demo task.<br>
+
+*Approval of Minutes:<br>	
+1 Finish the demo task to TA. <br>
+2 Clear state the tasks we need to finish next deliverable.<br>
