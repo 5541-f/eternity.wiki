@@ -17,6 +17,7 @@ Update Data：2016-02-19<br>
 9th Meeting March.15, 2016<br>
 10th Meeting March.22, 2016<br>
 11th Meeting March.29, 2016<br>
+12th Meeting April.8, 2016<br>
 
 ####1st Meeting
 *Meeting Number:1st	Meeting Place:	Website of Slack	Meeting Date:	Jan.20, 2016<br>
@@ -257,3 +258,29 @@ Start Time:	20:15      End Time:	20:30<br>
 *Approval of Minutes:<br>	
 1 Finish the demo task to TA. <br>
 2 Clear state the tasks we need to finish next deliverable.<br>
+
+####12th Meeting
+Meeting Minutes for Team F
+Meeting Number:	12th	Meeting Place:	Hall Rm543 and Slack	Meeting Date:	April.8,2016
+
+Members	Present:<br>
+Karl<br>Dana Short<br>D.Richard <br> Yi Shen <br>Yiguo Sun<br>
+Facilitator:	Yiguo, Richard,  Recorder:	Dana <br>	
+Start Time:	19:10      End Time:	20:30<br>
+ 
+*Purpose:<br>
+1	share the task<br>
+2      more detail, please check <br>
+http://users.encs.concordia.ca/~kamthan/courses/comp-5541/project_description.pdf<br>
+3 clear about tasks for D4<br>
+
+
+*Approval of Minutes:<br>	
+1 List the checklist for D4 (technical reasons for making following decisions)<br>
+1.1	Algorithm in Pseudocode<br>
+1.2	Debugging Capture Image<br>
+1.3	Software architecture description for the macro-architectural design<br>
+1.4	CRC model for the micro-architectural design<br>
+1.5	a presentation of retrospectives from Iteration I and of lessons learned (if any) from design. <br>
+2	Nice writing format<br>
+3     Prepare the slices for presentation<br>
