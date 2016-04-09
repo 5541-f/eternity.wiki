@@ -29,7 +29,7 @@
 
 [[Weekly Minutes|weekly-minutes]]
 
-[[Role and Responsibilities|Role and Responsibilities]]
+[[Role and Responsibilities|Responsibilities Table]]
 
 [[Details of Contributions (Please update your own)|Details of Contributions on Deliverable #1]]
 
