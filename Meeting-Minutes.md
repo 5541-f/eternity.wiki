@@ -282,5 +282,7 @@ http://users.encs.concordia.ca/~kamthan/courses/comp-5541/project_description.pd
 1.3	Software architecture description for the macro-architectural design<br>
 1.4	CRC model for the micro-architectural design<br>
 1.5	a presentation of retrospectives from Iteration I and of lessons learned (if any) from design. <br>
+1.6	ASQ including TA’s answer<br>
+1.7	Individual function task design for ASQ<br>
 2	Nice writing format<br>
 3     Prepare the slices for presentation<br>
